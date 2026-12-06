@@ -1,6 +1,7 @@
 # Sweet Catch! 專案內容
 目前場景為 `SampleScene`
 玩家使用方向鍵在 3×3 盤面移動盤子，接住由上方掉落的 Donut，並避開 Bomb
+
 場景主要物件：
 - `Main Camera`：主攝影機，俯視遊戲盤面
 - `Directional Light`：方向光與場景陰影
